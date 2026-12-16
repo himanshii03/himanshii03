@@ -1,16 +1,27 @@
-## Hi there 👋
+<h1> Hii I'm Himanshi 👋</h1>
 
-<!--
-**himanshii03/himanshii03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 💫 About Me:
+BCom Student | MBA Student | Aspiring Data Analyst <br>
+Skilled in Excel, SQL, Power BI, Tableau & Tally<br>
+Passionate about turning data into insights <br>
+Currently building real-world projects to improve skills
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+LinkedIn
+Email
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+Tally
+Postgres
+Power BI
+
+# 📊 GitHub Stats:
+￼<br/>
+￼<br/>
+￼
+
+## 🏆 GitHub Trophies
+￼
+
+---
+
