@@ -1,58 +1,23 @@
-– Stylish Version"}
-<h1 align="center">Hi 👋, I'm Himanshi</h1>
-<h3 align="center">BCom Student | MBA Student | Aspiring Data Analyst</h3>
-
----
-
+<h1> Hii I'm Himanshi</h1>
 # 💫 About Me:
-- 🎓 BCom Student | MBA Student
-- 📊 Aspiring Data Analyst
-- 💻 Skilled in Excel, SQL, Power BI, Tableau & Tally
-- 📈 Passionate about turning data into insights
-- 🌱 Currently building real-world projects to improve my skills
+BCom student |MBA Student| Aspiring Data Analyst  <br>Skilled in Excel, SQL, Power BI & TABLEAU<br>Passionate about turning data into insights  <br>Currently building real-world projects to improve skills
 
----
 
-## 🌐 Connect With Me:
-
-<p align="left">
-<a href="https://www.linkedin.com/in/himanshi-singh-7a1371267/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:himanshi2008207@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-</p>
-
----
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshi-singh-7a1371267/)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:himanshi2008207@gmail.com) 
 
 # 💻 Tech Stack:
-
-Tally
-PostgreSQL
-Power BI
-Microsoft Excel
-Tableau
-
----
-
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 # 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=himanshii03&theme=blueberry&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=himanshii03&theme=blueberry&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=himanshii03&theme=blueberry&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-￼
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=kumarayushhh8080-cell&theme=blueberry&no-frame=false&no-bg=true&margin-w=4)
 
-￼
 
-￼
-
----
-
-## 🏆 GitHub Trophies:
-
-￼
 
 ---
-
-### 👀 Profile Visitors:
-
-![](https://visitcount.itsvg.in/api?id=himanshi
+[![](https://visitcount.itsvg.in/api?id=himanshii03&icon=0&color=0)](https://visitcount.itsvg.in)
 
